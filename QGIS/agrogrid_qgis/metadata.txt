@@ -1,0 +1,15 @@
+[general]
+name=AgroGrid QGIS
+description=Obracana i przesuwana siatka do podziału wybranego pola na strefy
+version=0.1.0
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+author=erse486
+email=
+category=Vector
+icon=icon.svg
+homepage=https://github.com/erse486/agrogrid
+tracker=https://github.com/erse486/agrogrid/issues
+repository=https://github.com/erse486/agrogrid
+experimental=True
+hasProcessingProvider=no
