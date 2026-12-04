@@ -1,0 +1,21 @@
+AgroGrid PC 0.1.0 — Do czego służy
+
+AgroGrid PC pomaga podzielić pole na strefy w QGIS, między innymi przy
+planowaniu pobierania próbek gleby i organizacji pracy w rolnictwie precyzyjnym.
+
+Po wybraniu warstwy i zaznaczeniu pojedynczego pola użytkownik włącza edycję
+i ustawia siatkę w panelu bocznym. Może określić powierzchnię komórki
+w hektarach, obrót od 0 do 180 stopni oraz przesunięcie wzdłuż obu osi.
+Siatkę można także przeciągać myszą na mapie.
+
+Komórki są przycinane do granicy pola. Fragmenty przy krawędzi mogą być
+mniejsze od ustawionej powierzchni. Podgląd pokazuje liczbę stref i ich
+powierzchnie przed zastosowaniem podziału.
+
+Zapis w tej samej warstwie zachowuje identyfikator największego fragmentu
+i dodaje pozostałe strefy. Podział jest jedną operacją do cofnięcia podczas
+sesji edycji. Zapis jako nowa warstwa tworzy osobny plik GeoPackage
+ze strefami wybranego pola.
+
+Wtyczka obsługuje poprawne geometrie Polygon i MultiPolygon 2D.
+Wersję 0.1.0 sprawdzono automatycznie na Windows i QGIS 4.2.2.

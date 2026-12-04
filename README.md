@@ -1,8 +1,14 @@
-# AgroGrid for QField
+# AgroGrid
 
 AgroGrid splits a selected field into zones using a square grid. Set the cell area in hectares, slide or rotate the grid over the field, and preview the result before saving. The largest fragment keeps the original feature ID. The other fragments are added to the same layer.
 
-## Choose your language / Wybierz język
+## PC — QGIS
+
+[AgroGrid PC 0.1.0](AgroGrid%20PC/) · [Pobierz ZIP](AgroGrid%20PC/agrogrid-pc-0.1.0.zip) · [Instrukcja instalacji](AgroGrid%20PC/INSTALACJA.txt)
+
+Desktop QGIS plugin with a dock panel, grid rotation, sliders and mouse dragging, and output to the current layer or a new GeoPackage. [Source code and tests](QGIS/).
+
+## Mobile — QField / Wybierz język
 
 | Edition | Install in QField | About AgroGrid |
 | --- | --- | --- |

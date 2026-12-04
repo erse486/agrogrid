@@ -1,0 +1,20 @@
+AgroGrid PC 0.1.0 — Instalacja w QGIS
+
+1. Pobierz paczkę ZIP z adresu
+
+https://raw.githubusercontent.com/erse486/agrogrid/main/AgroGrid%20PC/agrogrid-pc-0.1.0.zip
+
+2. Otwórz QGIS i wybierz Wtyczki → Zarządzanie wtyczkami → Zainstaluj z ZIP.
+3. Wskaż pobrany plik agrogrid-pc-0.1.0.zip i kliknij Zainstaluj wtyczkę.
+4. Włącz AgroGrid QGIS na liście wtyczek, jeśli jest wyłączona.
+5. Otwórz panel zieloną ikoną AgroGrid na górnym pasku lub przez Wektor → AgroGrid.
+
+Wybierz warstwę pól, zaznacz jeden poligon i kliknij Wczytaj zaznaczone pole.
+Włącz edycję, ustaw siatkę i wybierz sposób zapisu.
+
+Zapisz w tej warstwie dodaje podział do sesji edycji. Aby utrwalić zmiany
+na dysku, kliknij dyskietkę zapisu edycji warstwy w QGIS.
+Zapisz jako nową warstwę tworzy nowy plik GeoPackage.
+
+Jeśli masz już zainstalowaną paczkę AgroGrid QGIS 0.1.0, to jest ta sama wersja.
+Nazwa widoczna w menedżerze wtyczek to AgroGrid QGIS.
